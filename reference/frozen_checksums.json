@@ -1,0 +1,51 @@
+{
+  "data": {
+    "FB15k/train.txt": {"bytes": 37606618, "sha256": "f9cdfd2685f6483bd3a499d433919b15d62f0715c6cf18b2ca30c2aa5c47a704", "lines": 483142},
+    "FB15k/valid.txt": {"bytes": 3895668, "sha256": "471929cde9cf74b1caa8348c2b601c8010d6b2f2a56bae49b4ebfd14c9bce855", "lines": 50000},
+    "FB15k/test.txt": {"bytes": 4601511, "sha256": "5b60b4de325482c3368e22d0b7452d465b09a610fea0ce3768d8b1e8b5a7e42a", "lines": 59071},
+    "WN18/train.txt": {"bytes": 4758553, "sha256": "24c9b02dc57d3ae8ca8467ce355995edee7be8eddc3bd070ee34d3c6fc3c95eb", "lines": 141442},
+    "WN18/valid.txt": {"bytes": 169033, "sha256": "13347bfb5e17d1cae003e0bfe29b4716d3ab748e8cfb6af997138d37da3a51dc", "lines": 5000},
+    "WN18/test.txt": {"bytes": 168947, "sha256": "d22c19d176d4ba6a6f0d0c6bfce39ab3c16e3b20e1df6f9efe0d9ed86542fa10", "lines": 5000},
+    "FB15k_weighted/train.txt": {"bytes": 75119657, "sha256": "fe20736bb48efb21aa4aacc35086f6f468aa27431be2a177f747c47dc7c6e85b", "lines": 966284},
+    "FB15k_weighted/valid.txt": {"bytes": 3895668, "sha256": "471929cde9cf74b1caa8348c2b601c8010d6b2f2a56bae49b4ebfd14c9bce855", "lines": 50000},
+    "FB15k_weighted/test.txt": {"bytes": 4601511, "sha256": "5b60b4de325482c3368e22d0b7452d465b09a610fea0ce3768d8b1e8b5a7e42a", "lines": 59071},
+    "Freebase/train.bin": {"bytes": 3656731776, "sha256": "be43aad11e0f77a87adb4c3e17373a85ba5e6f014c5b2a4db27e9cd4aedbef3e"},
+    "Freebase/valid.bin": {"bytes": 203151768, "sha256": "9748a53d6cdce9bc0606e31c03f1b8f41bbbf5164ccc4d23f2a02cd4e90623f4"},
+    "Freebase/test.bin": {"bytes": 203151768, "sha256": "058abc65348f62ac2339ab1519c7c236899fd368d83b5d0c84647bc250d38191"},
+    "Freebase/meta.txt": {"bytes": 43, "sha256": "5c7cd22ed2fedad5d2335fbf3eb5e1859d7527f387f2801ff76d66964ce7741f"},
+    "Freebase/entity2id.txt": {"bytes": 1626287592, "sha256": "bd25408adf550c7d2850fb649371f87771ee246b70310e0077ef50f609d4ac17", "lines": 86054152},
+    "Freebase/relation2id.txt": {"bytes": 769480, "sha256": "4f1a87c8ab2afa09c6b2884d950d7018ad50a750af2cce9bb52a6424d53c70ef", "lines": 14825},
+    "Wikidata5M/raw/wikidata5m_transductive_train.txt": {"sha256": "b3d312fbb168c1c45944f38742af19507d157c0ad65b87059b27ff793e87fab2"},
+    "Wikidata5M/raw/wikidata5m_transductive_valid.txt": {"sha256": "e6c468b17be80ae590cdadec2b1dc28d203eb5041a890586b2800d4e9a8bec6b"},
+    "Wikidata5M/raw/wikidata5m_transductive_test.txt": {"sha256": "69ee37d99f609a085bf13b1b29ce21bc2d8fd04a93787d0f1855dd4a53f13150"}
+  },
+  "freebase_meta": "86054151 14824 304727648 16929314 16929314",
+  "w5m_meta": "4594485 822 20614279 5163 5133",
+  "wikidata5m_archive": {"bytes": 168258020, "md5": "0bf759a13faec0c689052e3bfc582246"},
+  "partitions": {
+    "partitions/FB15k_P1.txt": {"bytes": 29902, "sha256": "e8eb0a40a5f6bacbfad515df272b2ff4106a1c26867272005aebf6a455cdf9dc", "entities": 14951, "parts": 1},
+    "partitions/FB15k_P2.txt": {"bytes": 29902, "sha256": "4add7581f8635b77a1af96b61ba4bb9dbff23a1ec0ffb5adbd8397b587cdc683", "entities": 14951, "parts": 2},
+    "partitions/FB15k_P4.txt": {"bytes": 29902, "sha256": "a25aa50cb4f171c436eab362934c9e9237f14adbe895d498297efa0a5683a7df", "entities": 14951, "parts": 4},
+    "partitions/WN18_P1.txt": {"bytes": 81886, "sha256": "1996d997c310adddc3ed3829b1b4bcb91a95051dc20b68aeafae1642277c7982", "entities": 40943, "parts": 1},
+    "partitions/WN18_P2.txt": {"bytes": 81886, "sha256": "ba99cff2d9d95f8bdfbe9a2d3e6b27fef8977fc17cb73e45e6710b9c26ced365", "entities": 40943, "parts": 2},
+    "partitions/WN18_P4.txt": {"bytes": 81886, "sha256": "70c0218b4984cfe83b0c7d618e8b69afa34c7da40625d27e6b41c7f91d07a8d2", "entities": 40943, "parts": 4},
+    "partitions/Wikidata5M_P1.txt": {"bytes": 9188970, "sha256": "96638b7b8164c74b1fa030b8483c091620f47ed02c3c704392ebefcb8bcd7023", "entities": 4594485, "parts": 1},
+    "partitions/Wikidata5M_P2.txt": {"bytes": 9188970, "sha256": "0c61dfde9a2a475edcd36957295f80ca71924b7cb9a990348324f30d7f1b3293", "entities": 4594485, "parts": 2},
+    "partitions/Wikidata5M_P4.txt": {"bytes": 9188970, "sha256": "08ea4b530b6f551d8062baa264984f8c87dd31e76c30097f3c6b76de6d7a05eb", "entities": 4594485, "parts": 4},
+    "partitions/Freebase_P2.txt": {"bytes": 172108302, "sha256": "ae67da214c1270d96deaa4053ce42b649ed390c4dd7534a382a1a3623297ef5d", "entities": 86054151, "parts": 2},
+    "partitions/Freebase_P4.txt": {"bytes": 172108302, "sha256": "00e24744e84e62f06a2809217f33b3ff7ecd72c975f26adb8cdf0c67417cb655", "entities": 86054151, "parts": 4},
+    "partitions/ablation/a10/FB15k_P4_metis.txt": {"bytes": 29902, "sha256": "3874348637144b5c979cc10fcdf175d5c0c2fa8b4a0d0699aa3ad9414795deee", "entities": 14951, "parts": 4},
+    "partitions/ablation/a10/FB15k_P4_refined.txt": {"bytes": 29902, "sha256": "37f06e8d657570cc794ecd763c766dc332a778eb831227529904cc682ff1807e", "entities": 14951, "parts": 4},
+    "partitions/ablation/f01/Wikidata5M_P4_metis_refined.txt": {"bytes": 9188970, "sha256": "08ea4b530b6f551d8062baa264984f8c87dd31e76c30097f3c6b76de6d7a05eb", "entities": 4594485, "parts": 4},
+    "partitions/ablation/f01/Wikidata5M_P4_random_refined.txt": {"bytes": 9188970, "sha256": "0e79db3b4de6c15dd1a1ebda46ce7ad057c3e1e1212b4d1d98653d17cd9453b5", "entities": 4594485, "parts": 4}
+  },
+  "sample_plan": {
+    "bytes": 203154548,
+    "sha256": "c435cd598149764c95e24c1f0aee5845d61e505c465ab94014508e5c88b30493",
+    "magic": "B2SMPAN1"
+  },
+  "omp_places": {
+    "bytes": 310,
+    "sha256": "c5387437915243cb0c065b791da56a5b1b461ae72850d8055778ddb43684f855"
+  }
+}

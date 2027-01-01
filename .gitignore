@@ -1,0 +1,144 @@
+# --- Local / large (do not ship) ---
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/.specstory/
+
+# Build products / binaries
+mobiuse-dist/train_bin
+mobiuse-dist/train_bin_*
+mobiuse-dist/test_bin
+mobiuse-dist/train_bin_diag
+mobiuse-dist/train_bin_ablate
+mobiuse-dist/eval_fb_bin
+mobiuse-dist/eval_full_filtered
+mobiuse-dist/eval_full_filtered_diag
+mobiuse-dist/*.o
+mobiuse-dist/build/
+mobiuse-kernel/eval_bin
+mobiuse-kernel/train_bin
+mobiuse-kernel/test_bin
+mobiuse-kernel/*.o
+engine-ref/build/
+engine-ref/**/*.so
+# Sibling clean-accept tree is outside this repo; do not add it as a nested path.
+
+# Checkpoints & huge run artifacts
+**/checkpoints/
+**/*.bin
+!**/*.bin.sha256
+!mobiuse-dist/eval_plans/
+!mobiuse-dist/eval_plans/fb_eval_seed1_g4.bin
+mobiuse-dist/sweeps/
+mobiuse-dist/sweeps_*/
+mobiuse-dist/sweeps_fb/
+mobiuse-dist/sweeps_w5m/
+mobiuse-dist/timing.log
+mobiuse-kernel/timing.log
+mobiuse-dist/logs/
+**/results/
+# Formal Freebase OMP places: mobiuse-dist/config/omp_places_fb.txt (shipped)
+
+# Ablation run outputs (keep ability to regenerate via make)
+mobiuse-dist/ablation/
+mobiuse-dist/partitions/ablation/
+# Shipped frozen ablation partitions (a10 / f01); not f01_smoke or logs
+!mobiuse-dist/partitions/ablation/
+!mobiuse-dist/partitions/ablation/a10/
+!mobiuse-dist/partitions/ablation/a10/*.txt
+!mobiuse-dist/partitions/ablation/f01/
+!mobiuse-dist/partitions/ablation/f01/*.txt
+mobiuse-dist/partitions/ablation/f01/partition.log
+mobiuse-dist/partitions/ablation/f01_smoke/
+
+# Exploration / side trees (not production)
+mobiuse-dist-graphinit/
+mobiuse-dist-relshared/
+mobiuse-dist-seplr/
+mobiuse-kernel-seplr/
+mobiuse-dist-fbchunkneg/
+mobiuse-dist-fb-fullgrad/
+mobiuse-dist-fblrd/
+mobiuse-dist-fulledge-grad/
+mobiuse-dist-l37/
+mobiuse-dist-l40/
+mobiuse-dist-l41/
+mobiuse-dist-l42/
+mobiuse-dist-speedup/
+mobiuse-dist-w5m-hubs/
+mobiuse-wn-l38/
+diag_fb15k/
+profile_fb15k_nsys/
+logs_b123/
+mobiuse-dist/interleaved-backup/
+mobiuse-kernel/bern-backup/
+mobiuse-kernel/interleaved-backup/
+mobiuse-kernel/soa-backup/
+mobiuse-kernel/metis-*.tar.gz
+# Author exploration / offline diag (not needed for four-key repro; keep local)
+mobiuse-dist/train_advpar.cu
+mobiuse-dist/train_avx2.cu
+mobiuse-dist/train_bsearch.cu
+mobiuse-dist/train_prof.cu
+mobiuse-dist/train_diag.cu
+mobiuse-dist/train.cu.advpar_try
+mobiuse-dist/run_l34_chain.sh
+mobiuse-dist/run_l35_next.sh
+mobiuse-dist/run_w07v2r.sh
+mobiuse-dist/sweep.sh
+mobiuse-dist/sweep_fb.sh
+mobiuse-dist/mem_then_sens.sh
+mobiuse-dist/check_scalar_sass.py
+mobiuse-dist/diag_w5m_*.py
+
+# Author-only notes / backups
+Task*
+*checklist*
+cangku.md
+main.tex
+main.pdf
+figures/
+*.pdf
+*.png
+**/*.backup*
+**/*.bak*
+**/Makefile.backup*
+mobiuse-dist/md5.backup*
+mobiuse-kernel/*.backup*
+
+# Local baseline tree stays on disk; public repo does not ship it
+baselines/
+reference/published_results.json
+
+# Public-repo leftovers from §6.8; keep the files locally
+draw_mgpu_*.py
+mgpu_streams_new.tex
+exp_fb15k_*/
+analysis_fb15k_compute_split/
+analysis_fb15k_stage_gap/
+profile_fb15k_p2_nsys/
+mobiuse-dist/_bak_*/
+mobiuse-dist/check_ids.py
+mobiuse-dist/eval_fb_plan.cu
+mobiuse-dist/eval_fb_plan_bin
+mobiuse-dist/prep_wn18_2hop.py
+mobiuse-dist/b2_run_fb15k.sh
+mobiuse-dist/b2_run_freebase_isobyte.sh
+mobiuse-dist/b3_eval_ours_curve.sh
+mobiuse-dist/b3_summarize_curve.py
+mobiuse-dist/fp16/
+mobiuse-dist/sens_run.sh
+mobiuse-dist/report_sensitivity.py
+mobiuse-dist/prep_wikidata5m_weighted.py
+mobiuse-kernel/.vscode/
+mobiuse-kernel/.cursorindexingignore
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+
+# Bulky dumps
+**/*.ranks.tsv
+**/gpu_mem_*.csv
+mobiuse-dist/TRAIN_ARGS*
